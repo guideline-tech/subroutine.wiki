@@ -107,7 +107,7 @@ op.system_defaults # => { trigger: "manual" }
 Retrieve the inputs within [group] merged with the defaults relevant to [group].
 
 ```ruby
-op = UserInfoUpdateOp.new(first_name "Douglas")
+op = UserInfoUpdateOp.new(first_name: "Douglas")
 op.params # => { first_name: "Douglas" }
 op.defaults # => { trigger: "manual", request_key: "a30z" }
 op.params_with_defaults # => { first_name: "Douglas", trigger: "manual", request_key: "a30z" }
