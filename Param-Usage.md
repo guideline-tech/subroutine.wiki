@@ -34,7 +34,7 @@ class UserInfoUpdateOp < ::Subroutine::Op
   
   def perform
     user.update(user_params)
-    ContactInfoUpdateOp.submit!(contact_params.merge(user: user))
+    ContactInfoUpdateOp.submit!(contact_params)
   end
 end
 ```
