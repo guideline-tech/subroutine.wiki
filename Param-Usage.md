@@ -21,7 +21,7 @@ end
 class UserInfoUpdateOp < ::Subroutine::Op
   include ::Subroutine::AssociationFields
   
-  association :user
+  inputs_from ContactInfoUpdateOp, group :contact
   
   string :request_key, default: -> { SecureRandom.hex }
   string :trigger, default: "manual", group: "system"
@@ -31,8 +31,6 @@ class UserInfoUpdateOp < ::Subroutine::Op
     string :last_name
     date :dob
   end
-
-  inputs_from ContactInfoUpdateOp, group :contact
   
   def perform
     user.update(user_params)
