@@ -16,7 +16,8 @@ class ContactInfoUpdateOp < Subroutine::Op
     user.save! if user.changed?
   end
 end
-
+```
+```ruby
 class UserInfoUpdateOp < ::Subroutine::Op
   include ::Subroutine::AssociationFields
   
