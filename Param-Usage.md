@@ -71,9 +71,9 @@ op.defaults # => { trigger: "manual", request_key: "a30z" }
 
 ```ruby
 op = UserInfoUpdateOp.new(dob: "1980-01-01")
-op.params # => { dob: "1980-01-01" }
+op.params # => { dob: Tue, 01 Jan 1980 }
 op.defaults # => { trigger: "manual", request_key: "a30z" }
-op.params_with_defaults # => { dob: "1980-01-01", trigger: "manual", request_key: "a30z" }
+op.params_with_defaults # => { dob: Tue, 01 Jan 1980, trigger: "manual", request_key: "a30z" }
 ```
 
 ### original_params
