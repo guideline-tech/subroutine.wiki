@@ -21,7 +21,7 @@ end
 class UserInfoUpdateOp < ::Subroutine::Op
   include ::Subroutine::AssociationFields
   
-  fields_from ContactInfoUpdateOp, group :contact
+  fields_from ContactInfoUpdateOp, group: :contact
   
   string :request_key, default: -> { SecureRandom.hex }
   string :trigger, default: "manual", group: "system"
