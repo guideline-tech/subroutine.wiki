@@ -27,9 +27,9 @@ class MyOp
   protected
   def perform
     fail! :base, "What is going on, why would you do this?" if first_name == "Bob"
-    fail! :first_name, "is invalid" if first_name = "Ralph"
+    fail! :first_name, "is invalid" if first_name == "Ralph"
 
-    if first_name = "Douglas"
+    if first_name == "Douglas"
       errors.add(:first_name, "cannot be Douglas")
       fail!
     end
