@@ -22,6 +22,8 @@ end
 ```
 
 ```ruby
+require "subroutine/association_fields"
+
 class RecordTouchOp < ::Subroutine::Op
   include ::Subroutine::AssociationFields
 
