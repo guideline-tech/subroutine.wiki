@@ -1,6 +1,8 @@
 The `Subroutine::AssociationFields` module provides an interface for loading ActiveRecord instances easily.
 
 ```ruby
+require "subroutine/association_fields"
+
 class UserUpdateOp < ::Subroutine::Op
   include ::Subroutine::AssociationFields
 
