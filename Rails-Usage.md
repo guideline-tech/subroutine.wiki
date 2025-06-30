@@ -41,7 +41,7 @@ end
 
 #### Controller(s)
 
-I've found that a great way to handle errors with ops is to allow you top level controller to appropriately
+I've found that a great way to handle errors with ops is to allow your top level controller to appropriately
 render errors in a consistent way. This is exceptionally easy for api-driven apps.
 
 
