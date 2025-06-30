@@ -55,7 +55,7 @@ class MyOp
 end
 ```
 
-Errors will be extracted from things like ActiveRecord objects is the resulting error is compatible:
+Errors will be extracted from things like ActiveRecord objects if the resulting error is compatible:
 
 ```ruby
 class MyOp
